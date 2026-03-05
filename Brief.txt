@@ -1,0 +1,23 @@
+Hi M,
+
+Currently, for the ACME Bank project we periodically receive a set of files with information used in downstream processes. I'll send you a representative sample of the files we're receiving so you can see exactly the format and structure.
+
+The problem is that, right now, the loading and preparation of this data is being done manually. This process is quite tedious and error-prone, since it involves reviewing files, organizing the information, and making sure everything is in the right format before it can be used.
+
+The idea would be to automate this workflow with a small data infrastructure. Specifically, I'd propose the following:
+
+1. Define a database structure that correctly represents the information contained in the files we receive. This would allow storing the data consistently and making it queryable.
+
+2. Develop Python loaders that automatically read the received files and insert them into the database following the defined structure. This would eliminate the manual loading.
+
+3. Create a small viewer or diagnostic tool that allows quickly checking whether the received information is complete and consistent. For example, detecting missing files, format issues, or incomplete data.
+
+4. If possible, integrate a simple file upload utility into that same diagnostic tool, so that from the interface itself new files can be uploaded and the loading process can be executed without doing it manually.
+
+5. Automatically prepare the output needed for downstream processes, generating the files or structures those processes require from the information stored in the database.
+
+The goal is to transform the current process, which is manual and doesn't scale, into an automated, traceable, and more robust workflow.
+
+When I get a chance, I'll send you the sample files so we can review together the best way to structure all of this.
+
+Thanks.
